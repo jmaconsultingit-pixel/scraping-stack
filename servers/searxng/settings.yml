@@ -1,0 +1,61 @@
+# SearXNG settings — Plan D+ configuration
+# Self-hosted federated search, replaces Tavily, $0/month
+
+use_default_settings: true
+
+general:
+  instance_name: "AEGIS Search"
+  debug: false
+  privacypolicy_url: false
+  contact_url: false
+  enable_metrics: false
+
+search:
+  safe_search: 0
+  autocomplete: "google"
+  default_lang: "en"
+  formats:
+    - html
+    - json
+
+server:
+  secret_key: "aegis-plan-d-plus-searxng-2026"
+  bind_address: "0.0.0.0"
+  port: 8888
+  limiter: false
+  image_proxy: false
+  # Public instance: false (LAN-only)
+  public_instance: false
+
+ui:
+  static_use_hash: true
+  default_theme: simple
+  default_locale: en
+
+engines:
+  # Keep only the engines we trust
+  - name: duckduckgo
+    disabled: false
+  - name: google
+    disabled: false
+  - name: brave
+    disabled: false
+  - name: wikipedia
+    disabled: false
+  - name: bing
+    disabled: true       # less reliable
+  - name: qwant
+    disabled: true       # often rate-limited
+  - name: yahoo
+    disabled: true       # not needed
+
+outgoing:
+  request_timeout: 10.0
+  max_request_timeout: 15.0
+  useragent_suffix: ""
+  # Network: only use the AEGIS scraping user agent
+  useragent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+
+# No Redis needed for single-instance
+redis:
+  url: false
