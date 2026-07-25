@@ -189,7 +189,7 @@ Self-hosted search aggregator via Docker. Configured as a LAN-only private insta
 
 ```bash
 # Clone the repo
-git clone https://github.com/jimmy3645/scraping-stack.git
+git clone https://github.com/jmaconsultingit-pixel/scraping-stack.git
 cd scraping-stack
 
 # Python dependencies
@@ -327,4 +327,4 @@ Scraping Stack/
 
 ---
 
-*Part of the AEGIS Ecosystem — [APEX-NORTH](https://github.com/jimmy3645/apex-north) · [Hermes OS](https://github.com/jimmy3645/hermes-os)*
+*Part of the AEGIS Ecosystem — [APEX-NORTH](https://github.com/jmaconsultingit-pixel/apex-north) · [Hermes OS](https://github.com/jmaconsultingit-pixel/hermes-os)*

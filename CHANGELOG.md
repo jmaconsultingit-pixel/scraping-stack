@@ -70,7 +70,7 @@
 ### Deployment Context
 - **Host:** Windows 10, this machine
 - **Path:** `C:\aegis\200 Projects\Scraping Stack\`
-- **GitHub:** [github.com/jimmy3645/scraping-stack](https://github.com/jimmy3645/scraping-stack)
+- **GitHub:** [github.com/jmaconsultingit-pixel/scraping-stack](https://github.com/jmaconsultingit-pixel/scraping-stack)
 - **Hermes integration:** Health check API → `:5173` dashboard
 
 ### Known Limitations
